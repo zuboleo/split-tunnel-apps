@@ -1,1 +1,1 @@
-com.google.android.youtube,com.nexstreaming.app.kinemasterfree,com.suno.android,com.tumblr,com.turkcell.bip,network.loki.messenger
+com.google.android.youtube,com.nexstreaming.app.kinemasterfree,com.tumblr,network.loki.messenger
